@@ -73,7 +73,7 @@
           "venue": "KSPO_DOME",
           "start": "2026-12-05T16:00",
           "runtimeMin": 150,
-          "predictedEnd": "2026-12-05T18:30",
+          "predictedEnd": "2026-12-05T19:30",
           "startSource": "schedule",
           "audienceEstimate": 14000,
           "audienceSource": "venue_median"
@@ -94,7 +94,7 @@
           "venue": "TICKETLINK_ARENA",
           "start": "2026-12-06T14:00",
           "runtimeMin": 120,
-          "predictedEnd": "2026-12-06T16:00",
+          "predictedEnd": "2026-12-06T16:50",
           "startSource": "schedule",
           "audienceEstimate": 6500,
           "audienceSource": "venue_median"
@@ -108,7 +108,7 @@
           "venue": "TICKETLINK_ARENA",
           "start": "2026-12-06T19:00",
           "runtimeMin": 120,
-          "predictedEnd": "2026-12-06T21:00",
+          "predictedEnd": "2026-12-06T21:50",
           "startSource": "schedule",
           "audienceEstimate": 6500,
           "audienceSource": "venue_median"
@@ -129,7 +129,7 @@
           "venue": "OLYMPIC_HALL",
           "start": "2026-12-12T19:00",
           "runtimeMin": 100,
-          "predictedEnd": "2026-12-12T20:40",
+          "predictedEnd": "2026-12-12T21:25",
           "startSource": "schedule",
           "audienceEstimate": 2400,
           "audienceSource": "venue_median"
