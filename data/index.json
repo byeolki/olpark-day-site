@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:13",
+ "generatedAt": "2026-11-28T19:17",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -62,7 +62,7 @@
   {
    "date": "2026-11-28",
    "file": "days/2026-11-28.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "high",
    "shows": [
     {
      "id": "evt5168-2026-11-28T1800",
@@ -97,7 +97,7 @@
   {
    "date": "2026-11-29",
    "file": "days/2026-11-29.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "high",
    "shows": [
     {
      "id": "evt5168-2026-11-29T1700",
@@ -188,7 +188,7 @@
   {
    "date": "2026-12-06",
    "file": "days/2026-12-06.json",
-   "crowdLevel": "low",
+   "crowdLevel": "medium",
    "shows": [
     {
      "id": "evt5161-2026-12-06T1600",
