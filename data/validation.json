@@ -28,8 +28,8 @@
   ],
   "dispersion": {
     "compliance60": {
-      "rushReductionPct": -1.8,
-      "co2KgSavedPerShowDay": 22.4
+      "rushReductionPct": 0.1,
+      "co2KgSavedPerShowDay": 3.9
     }
   }
 }

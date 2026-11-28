@@ -1255,36 +1255,36 @@
       ],
       "estimatedWaitMin": {
         "C": [
-          7,
+          0,
           0,
           0,
           0,
           0
         ],
         "W2": [
-          5,
+          0,
           0,
           0,
           0,
           0
         ],
         "S4": [
-          8,
+          0,
           0,
           0,
           0,
           0
         ],
         "W1": [
-          5,
+          0,
           0,
           0,
           0,
           0
         ],
         "S3": [
-          10,
-          2,
+          0,
+          0,
           0,
           0,
           0
@@ -1300,21 +1300,21 @@
       "dispersion": [
         {
           "compliance": 0,
-          "rushMin": 33,
-          "queuedVehMin": 2592,
-          "co2Kg": 55.7
+          "rushMin": 12,
+          "queuedVehMin": 0.4,
+          "co2Kg": 0
         },
         {
           "compliance": 0.3,
-          "rushMin": 33,
-          "queuedVehMin": 1674,
-          "co2Kg": 36
+          "rushMin": 12,
+          "queuedVehMin": 0.28,
+          "co2Kg": 0
         },
         {
           "compliance": 0.6,
-          "rushMin": 34,
-          "queuedVehMin": 757,
-          "co2Kg": 16.3
+          "rushMin": 12,
+          "queuedVehMin": 0.16,
+          "co2Kg": 0
         }
       ]
     }
@@ -1336,13 +1336,13 @@
         },
         {
           "from": "2026-12-12T21:25",
-          "to": "2026-12-12T21:58",
+          "to": "2026-12-12T21:37",
           "reason": "exit_rush"
         }
       ],
       "overflowNeededBy": null,
       "preAlertAt": "2026-12-12T10:00",
-      "exitRushMin": 33
+      "exitRushMin": 12
     }
   }
 }

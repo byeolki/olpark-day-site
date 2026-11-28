@@ -1255,66 +1255,66 @@
       ],
       "estimatedWaitMin": {
         "C": [
-          20,
-          12,
-          4,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "W2": [
-          22,
-          14,
-          6,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "S4": [
-          13,
-          5,
+          0,
+          0,
           0,
           0,
           0
         ],
         "W1": [
-          18,
-          10,
-          2,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "S3": [
-          11,
-          3,
+          0,
+          0,
           0,
           0,
           0
         ]
       },
       "advice": {
-        "C": 10,
-        "W2": 10,
+        "C": 0,
+        "W2": 0,
         "S4": 0,
-        "W1": 10,
+        "W1": 0,
         "S3": 0
       },
       "dispersion": [
         {
           "compliance": 0,
-          "rushMin": 47,
-          "queuedVehMin": 7020,
-          "co2Kg": 150.9
+          "rushMin": 12,
+          "queuedVehMin": 0.4,
+          "co2Kg": 0
         },
         {
           "compliance": 0.3,
-          "rushMin": 47,
-          "queuedVehMin": 4535,
-          "co2Kg": 97.5
+          "rushMin": 12,
+          "queuedVehMin": 0.28,
+          "co2Kg": 0
         },
         {
           "compliance": 0.6,
-          "rushMin": 48,
-          "queuedVehMin": 2050,
-          "co2Kg": 44.1
+          "rushMin": 12,
+          "queuedVehMin": 0.16,
+          "co2Kg": 0
         }
       ]
     },
@@ -1330,66 +1330,66 @@
       ],
       "estimatedWaitMin": {
         "C": [
-          20,
-          12,
-          4,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "W2": [
-          22,
-          14,
-          6,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "S4": [
-          13,
-          5,
+          0,
+          0,
           0,
           0,
           0
         ],
         "W1": [
-          18,
-          10,
-          2,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "S3": [
-          11,
-          3,
+          0,
+          0,
           0,
           0,
           0
         ]
       },
       "advice": {
-        "C": 10,
-        "W2": 10,
+        "C": 0,
+        "W2": 0,
         "S4": 0,
-        "W1": 10,
+        "W1": 0,
         "S3": 0
       },
       "dispersion": [
         {
           "compliance": 0,
-          "rushMin": 47,
-          "queuedVehMin": 7020,
-          "co2Kg": 150.9
+          "rushMin": 12,
+          "queuedVehMin": 0.4,
+          "co2Kg": 0
         },
         {
           "compliance": 0.3,
-          "rushMin": 47,
-          "queuedVehMin": 4535,
-          "co2Kg": 97.5
+          "rushMin": 12,
+          "queuedVehMin": 0.28,
+          "co2Kg": 0
         },
         {
           "compliance": 0.6,
-          "rushMin": 48,
-          "queuedVehMin": 2050,
-          "co2Kg": 44.1
+          "rushMin": 12,
+          "queuedVehMin": 0.16,
+          "co2Kg": 0
         }
       ]
     }
@@ -1411,13 +1411,13 @@
         },
         {
           "from": "2026-12-06T21:50",
-          "to": "2026-12-06T22:37",
+          "to": "2026-12-06T22:02",
           "reason": "exit_rush"
         }
       ],
       "overflowNeededBy": null,
       "preAlertAt": "2026-12-06T10:00",
-      "exitRushMin": 47
+      "exitRushMin": 12
     }
   }
 }
