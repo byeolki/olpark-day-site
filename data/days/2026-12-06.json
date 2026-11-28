@@ -1306,15 +1306,15 @@
         },
         {
           "compliance": 0.3,
-          "rushMin": 39,
-          "queuedVehMin": 5862,
-          "co2Kg": 126
+          "rushMin": 47,
+          "queuedVehMin": 4535,
+          "co2Kg": 97.5
         },
         {
           "compliance": 0.6,
-          "rushMin": 31,
-          "queuedVehMin": 4703,
-          "co2Kg": 101.1
+          "rushMin": 48,
+          "queuedVehMin": 2050,
+          "co2Kg": 44.1
         }
       ]
     },
@@ -1381,15 +1381,15 @@
         },
         {
           "compliance": 0.3,
-          "rushMin": 39,
-          "queuedVehMin": 5862,
-          "co2Kg": 126
+          "rushMin": 47,
+          "queuedVehMin": 4535,
+          "co2Kg": 97.5
         },
         {
           "compliance": 0.6,
-          "rushMin": 31,
-          "queuedVehMin": 4703,
-          "co2Kg": 101.1
+          "rushMin": 48,
+          "queuedVehMin": 2050,
+          "co2Kg": 44.1
         }
       ]
     }

@@ -19,13 +19,6 @@
       "baselineB2": 236
     },
     {
-      "target": "fill_time",
-      "unit": "min",
-      "model": 21,
-      "baselineB1": null,
-      "baselineB2": 34
-    },
-    {
       "target": "exit_rush_length",
       "unit": "min",
       "model": 11,
@@ -35,8 +28,8 @@
   ],
   "dispersion": {
     "compliance60": {
-      "rushReductionPct": 31,
-      "co2KgSavedPerShowDay": 42.5
+      "rushReductionPct": -1.8,
+      "co2KgSavedPerShowDay": 22.4
     }
   }
 }

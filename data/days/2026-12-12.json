@@ -1306,15 +1306,15 @@
         },
         {
           "compliance": 0.3,
-          "rushMin": 28,
-          "queuedVehMin": 2164,
-          "co2Kg": 46.5
+          "rushMin": 33,
+          "queuedVehMin": 1674,
+          "co2Kg": 36
         },
         {
           "compliance": 0.6,
-          "rushMin": 22,
-          "queuedVehMin": 1737,
-          "co2Kg": 37.3
+          "rushMin": 34,
+          "queuedVehMin": 757,
+          "co2Kg": 16.3
         }
       ]
     }
