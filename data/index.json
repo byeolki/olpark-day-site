@@ -1,0 +1,140 @@
+{
+  "generatedAt": "2026-11-28T20:00",
+  "modelVersion": "fixture",
+  "crowdThresholds": {
+    "medium": 1800,
+    "high": 2600,
+    "very_high": 3400
+  },
+  "zones": [
+    {
+      "id": "C",
+      "name": {
+        "ko": "중앙 주차장(북2·동2·남2문)",
+        "en": "Central lot (N2/E2/S2 gates)"
+      },
+      "usualMax": 2300,
+      "exitLanes": 6,
+      "realtime": true
+    },
+    {
+      "id": "W2",
+      "name": {
+        "ko": "서2문 주차장",
+        "en": "West 2 gate lot"
+      },
+      "usualMax": 520,
+      "exitLanes": 2,
+      "realtime": false
+    },
+    {
+      "id": "S4",
+      "name": {
+        "ko": "남4문 주차장",
+        "en": "South 4 gate lot"
+      },
+      "usualMax": 640,
+      "exitLanes": 2,
+      "realtime": false
+    },
+    {
+      "id": "W1",
+      "name": {
+        "ko": "서1문 주차장",
+        "en": "West 1 gate lot"
+      },
+      "usualMax": 310,
+      "exitLanes": 1,
+      "realtime": false
+    },
+    {
+      "id": "S3",
+      "name": {
+        "ko": "남3문 주차장",
+        "en": "South 3 gate lot"
+      },
+      "usualMax": 260,
+      "exitLanes": 1,
+      "realtime": false
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-05",
+      "file": "days/2026-12-05.json",
+      "crowdLevel": "very_high",
+      "shows": [
+        {
+          "id": "evt9001-2026-12-05T1600",
+          "name": {
+            "ko": "샘플 연말 콘서트",
+            "en": "Sample Year-End Concert"
+          },
+          "venue": "KSPO_DOME",
+          "start": "2026-12-05T16:00",
+          "runtimeMin": 150,
+          "predictedEnd": "2026-12-05T18:30",
+          "startSource": "schedule",
+          "audienceEstimate": 14000,
+          "audienceSource": "venue_median"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "file": "days/2026-12-06.json",
+      "crowdLevel": "medium",
+      "shows": [
+        {
+          "id": "evt9002-2026-12-06T1400",
+          "name": {
+            "ko": "샘플 뮤지컬 갈라",
+            "en": "Sample Musical Gala"
+          },
+          "venue": "TICKETLINK_ARENA",
+          "start": "2026-12-06T14:00",
+          "runtimeMin": 120,
+          "predictedEnd": "2026-12-06T16:00",
+          "startSource": "schedule",
+          "audienceEstimate": 6500,
+          "audienceSource": "venue_median"
+        },
+        {
+          "id": "evt9002-2026-12-06T1900",
+          "name": {
+            "ko": "샘플 뮤지컬 갈라",
+            "en": "Sample Musical Gala"
+          },
+          "venue": "TICKETLINK_ARENA",
+          "start": "2026-12-06T19:00",
+          "runtimeMin": 120,
+          "predictedEnd": "2026-12-06T21:00",
+          "startSource": "schedule",
+          "audienceEstimate": 6500,
+          "audienceSource": "venue_median"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "file": "days/2026-12-12.json",
+      "crowdLevel": "low",
+      "shows": [
+        {
+          "id": "evt9003-2026-12-12T1900",
+          "name": {
+            "ko": "샘플 밴드 공연",
+            "en": "Sample Band Live"
+          },
+          "venue": "OLYMPIC_HALL",
+          "start": "2026-12-12T19:00",
+          "runtimeMin": 100,
+          "predictedEnd": "2026-12-12T20:40",
+          "startSource": "schedule",
+          "audienceEstimate": 2400,
+          "audienceSource": "venue_median"
+        }
+      ]
+    }
+  ]
+}
