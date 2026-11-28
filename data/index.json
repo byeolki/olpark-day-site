@@ -1,140 +1,973 @@
 {
-  "generatedAt": "2026-11-28T20:00",
-  "modelVersion": "fixture",
-  "crowdThresholds": {
-    "medium": 1800,
-    "high": 2600,
-    "very_high": 3400
+ "generatedAt": "2026-11-28T19:13",
+ "modelVersion": "2025v1",
+ "crowdThresholds": {
+  "medium": 1822,
+  "high": 1985,
+  "very_high": 2103
+ },
+ "zones": [
+  {
+   "id": "C",
+   "name": {
+    "ko": "중앙 주차장(북2·동2·남2문)",
+    "en": "Central lot (N2/E2/S2 gates)"
+   },
+   "usualMax": 2485,
+   "exitLanes": 9,
+   "realtime": true
   },
-  "zones": [
+  {
+   "id": "W2",
+   "name": {
+    "ko": "서2문 주차장",
+    "en": "West 2 gate lot"
+   },
+   "usualMax": 529,
+   "exitLanes": 2,
+   "realtime": false
+  },
+  {
+   "id": "S4",
+   "name": {
+    "ko": "남4문 주차장",
+    "en": "South 4 gate lot"
+   },
+   "usualMax": 146,
+   "exitLanes": 2,
+   "realtime": false
+  },
+  {
+   "id": "W1",
+   "name": {
+    "ko": "서1문 주차장",
+    "en": "West 1 gate lot"
+   },
+   "usualMax": 128,
+   "exitLanes": 2,
+   "realtime": false
+  },
+  {
+   "id": "S3",
+   "name": {
+    "ko": "남3문 주차장",
+    "en": "South 3 gate lot"
+   },
+   "usualMax": 131,
+   "exitLanes": 1,
+   "realtime": false
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-11-28",
+   "file": "days/2026-11-28.json",
+   "crowdLevel": "medium",
+   "shows": [
     {
-      "id": "C",
-      "name": {
-        "ko": "중앙 주차장(북2·동2·남2문)",
-        "en": "Central lot (N2/E2/S2 gates)"
-      },
-      "usualMax": 2300,
-      "exitLanes": 6,
-      "realtime": true
+     "id": "evt5168-2026-11-28T1800",
+     "name": {
+      "ko": "2026 다이나믹 듀오 단독 콘서트 ＂가끔씩 오래 보자＂ - 서울",
+      "en": "2026 다이나믹 듀오 단독 콘서트 ＂가끔씩 오래 보자＂ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-11-28T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-11-28T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
     },
     {
-      "id": "W2",
-      "name": {
-        "ko": "서2문 주차장",
-        "en": "West 2 gate lot"
-      },
-      "usualMax": 520,
-      "exitLanes": 2,
-      "realtime": false
-    },
-    {
-      "id": "S4",
-      "name": {
-        "ko": "남4문 주차장",
-        "en": "South 4 gate lot"
-      },
-      "usualMax": 640,
-      "exitLanes": 2,
-      "realtime": false
-    },
-    {
-      "id": "W1",
-      "name": {
-        "ko": "서1문 주차장",
-        "en": "West 1 gate lot"
-      },
-      "usualMax": 310,
-      "exitLanes": 1,
-      "realtime": false
-    },
-    {
-      "id": "S3",
-      "name": {
-        "ko": "남3문 주차장",
-        "en": "South 3 gate lot"
-      },
-      "usualMax": 260,
-      "exitLanes": 1,
-      "realtime": false
+     "id": "evt5159-2026-11-28T1800",
+     "name": {
+      "ko": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트",
+      "en": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-11-28T18:00",
+     "runtimeMin": 130,
+     "predictedEnd": "2026-11-28T20:54",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
     }
-  ],
-  "days": [
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "file": "days/2026-11-29.json",
+   "crowdLevel": "medium",
+   "shows": [
     {
-      "date": "2026-12-05",
-      "file": "days/2026-12-05.json",
-      "crowdLevel": "very_high",
-      "shows": [
-        {
-          "id": "evt9001-2026-12-05T1600",
-          "name": {
-            "ko": "샘플 연말 콘서트",
-            "en": "Sample Year-End Concert"
-          },
-          "venue": "KSPO_DOME",
-          "start": "2026-12-05T16:00",
-          "runtimeMin": 150,
-          "predictedEnd": "2026-12-05T19:30",
-          "startSource": "schedule",
-          "audienceEstimate": 14000,
-          "audienceSource": "venue_median"
-        }
-      ]
+     "id": "evt5168-2026-11-29T1700",
+     "name": {
+      "ko": "2026 다이나믹 듀오 단독 콘서트 ＂가끔씩 오래 보자＂ - 서울",
+      "en": "2026 다이나믹 듀오 단독 콘서트 ＂가끔씩 오래 보자＂ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-11-29T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-11-29T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
     },
     {
-      "date": "2026-12-06",
-      "file": "days/2026-12-06.json",
-      "crowdLevel": "medium",
-      "shows": [
-        {
-          "id": "evt9002-2026-12-06T1400",
-          "name": {
-            "ko": "샘플 뮤지컬 갈라",
-            "en": "Sample Musical Gala"
-          },
-          "venue": "TICKETLINK_ARENA",
-          "start": "2026-12-06T14:00",
-          "runtimeMin": 120,
-          "predictedEnd": "2026-12-06T16:50",
-          "startSource": "schedule",
-          "audienceEstimate": 6500,
-          "audienceSource": "venue_median"
-        },
-        {
-          "id": "evt9002-2026-12-06T1900",
-          "name": {
-            "ko": "샘플 뮤지컬 갈라",
-            "en": "Sample Musical Gala"
-          },
-          "venue": "TICKETLINK_ARENA",
-          "start": "2026-12-06T19:00",
-          "runtimeMin": 120,
-          "predictedEnd": "2026-12-06T21:50",
-          "startSource": "schedule",
-          "audienceEstimate": 6500,
-          "audienceSource": "venue_median"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "file": "days/2026-12-12.json",
-      "crowdLevel": "low",
-      "shows": [
-        {
-          "id": "evt9003-2026-12-12T1900",
-          "name": {
-            "ko": "샘플 밴드 공연",
-            "en": "Sample Band Live"
-          },
-          "venue": "OLYMPIC_HALL",
-          "start": "2026-12-12T19:00",
-          "runtimeMin": 100,
-          "predictedEnd": "2026-12-12T21:25",
-          "startSource": "schedule",
-          "audienceEstimate": 2400,
-          "audienceSource": "venue_median"
-        }
-      ]
+     "id": "evt5159-2026-11-29T1700",
+     "name": {
+      "ko": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트",
+      "en": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-11-29T17:00",
+     "runtimeMin": 130,
+     "predictedEnd": "2026-11-29T19:54",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
     }
-  ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "days/2026-12-04.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5161-2026-12-04T1900",
+     "name": {
+      "ko": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
+      "en": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-04T19:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-04T21:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "days/2026-12-05.json",
+   "crowdLevel": "medium",
+   "shows": [
+    {
+     "id": "evt5161-2026-12-05T1600",
+     "name": {
+      "ko": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
+      "en": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-05T16:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-05T18:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5171-2026-12-05T1800",
+     "name": {
+      "ko": "2026 비 (RAIN) CONCERT [THE SMOKE]",
+      "en": "2026 비 (RAIN) CONCERT [THE SMOKE]"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-05T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-05T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "file": "days/2026-12-06.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5161-2026-12-06T1600",
+     "name": {
+      "ko": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
+      "en": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-06T16:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-06T18:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5171-2026-12-06T1700",
+     "name": {
+      "ko": "2026 비 (RAIN) CONCERT [THE SMOKE]",
+      "en": "2026 비 (RAIN) CONCERT [THE SMOKE]"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-06T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-06T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "days/2026-12-11.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5172-2026-12-11T1900",
+     "name": {
+      "ko": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
+      "en": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-11T19:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-11T21:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "file": "days/2026-12-12.json",
+   "crowdLevel": "medium",
+   "shows": [
+    {
+     "id": "evt5172-2026-12-12T1700",
+     "name": {
+      "ko": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
+      "en": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-12T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-12T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5170-2026-12-12T1800",
+     "name": {
+      "ko": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
+      "en": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-12T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-12T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "file": "days/2026-12-13.json",
+   "crowdLevel": "medium",
+   "shows": [
+    {
+     "id": "evt5172-2026-12-13T1600",
+     "name": {
+      "ko": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
+      "en": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-13T16:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-13T18:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5170-2026-12-13T1700",
+     "name": {
+      "ko": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
+      "en": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-13T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-13T19:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "file": "days/2026-12-18.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5178-2026-12-18T1900",
+     "name": {
+      "ko": "2026 DAY6 Special Concert ‘The Present’",
+      "en": "2026 DAY6 Special Concert ‘The Present’"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-18T19:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-18T21:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5186-2026-12-18T1930",
+     "name": {
+      "ko": "2026 XIA Musical Concert with Orchestra Vol.9",
+      "en": "2026 XIA Musical Concert with Orchestra Vol.9"
+     },
+     "venue": "TICKETLINK_ARENA",
+     "start": "2026-12-18T19:30",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-18T22:03",
+     "startSource": "schedule",
+     "audienceEstimate": 3500,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5174-2026-12-18T2000",
+     "name": {
+      "ko": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
+      "en": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-18T20:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-18T22:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "file": "days/2026-12-19.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5174-2026-12-19T1800",
+     "name": {
+      "ko": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
+      "en": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-19T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-19T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5178-2026-12-19T1800",
+     "name": {
+      "ko": "2026 DAY6 Special Concert ‘The Present’",
+      "en": "2026 DAY6 Special Concert ‘The Present’"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-19T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-19T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5186-2026-12-19T1800",
+     "name": {
+      "ko": "2026 XIA Musical Concert with Orchestra Vol.9",
+      "en": "2026 XIA Musical Concert with Orchestra Vol.9"
+     },
+     "venue": "TICKETLINK_ARENA",
+     "start": "2026-12-19T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-19T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 3500,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "file": "days/2026-12-20.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5174-2026-12-20T1700",
+     "name": {
+      "ko": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
+      "en": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-20T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-20T19:33",
+     "startSource": "manual",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5178-2026-12-20T1700",
+     "name": {
+      "ko": "2026 DAY6 Special Concert ‘The Present’",
+      "en": "2026 DAY6 Special Concert ‘The Present’"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-20T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-20T19:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5186-2026-12-20T1700",
+     "name": {
+      "ko": "2026 XIA Musical Concert with Orchestra Vol.9",
+      "en": "2026 XIA Musical Concert with Orchestra Vol.9"
+     },
+     "venue": "TICKETLINK_ARENA",
+     "start": "2026-12-20T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-20T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 3500,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "file": "days/2026-12-24.json",
+   "crowdLevel": "medium",
+   "shows": [
+    {
+     "id": "evt5179-2026-12-24T1930",
+     "name": {
+      "ko": "2026 THE BOYZ CONCERT : ZENERATION III",
+      "en": "2026 THE BOYZ CONCERT : ZENERATION III"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-24T19:30",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-24T22:14",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5173-2026-12-24T2000",
+     "name": {
+      "ko": "2026 박진영 콘서트 〈WET〉",
+      "en": "2026 박진영 콘서트 〈WET〉"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-24T20:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-24T22:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "file": "days/2026-12-25.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5173-2026-12-25T1700",
+     "name": {
+      "ko": "2026 박진영 콘서트 〈WET〉",
+      "en": "2026 박진영 콘서트 〈WET〉"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-25T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-25T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5179-2026-12-25T1800",
+     "name": {
+      "ko": "2026 THE BOYZ CONCERT : ZENERATION III",
+      "en": "2026 THE BOYZ CONCERT : ZENERATION III"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-25T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-25T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5182-2026-12-25T1830",
+     "name": {
+      "ko": "2026 CRUSH CONCERT [CRUSH H♥UR]",
+      "en": "2026 CRUSH CONCERT [CRUSH H♥UR]"
+     },
+     "venue": "TICKETLINK_ARENA",
+     "start": "2026-12-25T18:30",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-25T21:03",
+     "startSource": "schedule",
+     "audienceEstimate": 3500,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "file": "days/2026-12-26.json",
+   "crowdLevel": "very_high",
+   "shows": [
+    {
+     "id": "evt5179-2026-12-26T1700",
+     "name": {
+      "ko": "2026 THE BOYZ CONCERT : ZENERATION III",
+      "en": "2026 THE BOYZ CONCERT : ZENERATION III"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-26T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-26T19:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5182-2026-12-26T1800",
+     "name": {
+      "ko": "2026 CRUSH CONCERT [CRUSH H♥UR]",
+      "en": "2026 CRUSH CONCERT [CRUSH H♥UR]"
+     },
+     "venue": "TICKETLINK_ARENA",
+     "start": "2026-12-26T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-26T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 3500,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5173-2026-12-26T1800",
+     "name": {
+      "ko": "2026 박진영 콘서트 〈WET〉",
+      "en": "2026 박진영 콘서트 〈WET〉"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2026-12-26T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-26T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "file": "days/2026-12-27.json",
+   "crowdLevel": "medium",
+   "shows": [
+    {
+     "id": "evt5179-2026-12-27T1600",
+     "name": {
+      "ko": "2026 THE BOYZ CONCERT : ZENERATION III",
+      "en": "2026 THE BOYZ CONCERT : ZENERATION III"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-27T16:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-27T18:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5182-2026-12-27T1700",
+     "name": {
+      "ko": "2026 CRUSH CONCERT [CRUSH H♥UR]",
+      "en": "2026 CRUSH CONCERT [CRUSH H♥UR]"
+     },
+     "venue": "TICKETLINK_ARENA",
+     "start": "2026-12-27T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-27T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 3500,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "file": "days/2026-12-31.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5177-2026-12-31T2100",
+     "name": {
+      "ko": "2026 성시경 연말 콘서트 〈성시경〉",
+      "en": "2026 성시경 연말 콘서트 〈성시경〉"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2026-12-31T21:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2026-12-31T23:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "file": "days/2027-01-01.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5177-2027-01-01T1900",
+     "name": {
+      "ko": "2026 성시경 연말 콘서트 〈성시경〉",
+      "en": "2026 성시경 연말 콘서트 〈성시경〉"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-01T19:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-01T21:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "file": "days/2027-01-02.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5177-2027-01-02T1800",
+     "name": {
+      "ko": "2026 성시경 연말 콘서트 〈성시경〉",
+      "en": "2026 성시경 연말 콘서트 〈성시경〉"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-02T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-02T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "file": "days/2027-01-03.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5177-2027-01-03T1800",
+     "name": {
+      "ko": "2026 성시경 연말 콘서트 〈성시경〉",
+      "en": "2026 성시경 연말 콘서트 〈성시경〉"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-03T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-03T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "file": "days/2027-01-09.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5180-2027-01-09T1800",
+     "name": {
+      "ko": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 서울",
+      "en": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2027-01-09T18:00",
+     "runtimeMin": 150,
+     "predictedEnd": "2027-01-09T21:03",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "file": "days/2027-01-10.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5180-2027-01-10T1600",
+     "name": {
+      "ko": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 서울",
+      "en": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 서울"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2027-01-10T16:00",
+     "runtimeMin": 150,
+     "predictedEnd": "2027-01-10T19:03",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "file": "days/2027-01-15.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5181-2027-01-15T1900",
+     "name": {
+      "ko": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "en": "TAEYEON CONCERT - F.L.Y. in Seoul"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-15T19:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-15T21:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "file": "days/2027-01-16.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5181-2027-01-16T1700",
+     "name": {
+      "ko": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "en": "TAEYEON CONCERT - F.L.Y. in Seoul"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-16T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-16T19:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5184-2027-01-16T1800",
+     "name": {
+      "ko": "HYUKOH [33] TOUR - SEOUL",
+      "en": "HYUKOH [33] TOUR - SEOUL"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2027-01-16T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-16T20:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "file": "days/2027-01-17.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5184-2027-01-17T1700",
+     "name": {
+      "ko": "HYUKOH [33] TOUR - SEOUL",
+      "en": "HYUKOH [33] TOUR - SEOUL"
+     },
+     "venue": "OLYMPIC_HALL",
+     "start": "2027-01-17T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-17T19:33",
+     "startSource": "schedule",
+     "audienceEstimate": 2842,
+     "audienceSource": "venue_median"
+    },
+    {
+     "id": "evt5181-2027-01-17T1700",
+     "name": {
+      "ko": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "en": "TAEYEON CONCERT - F.L.Y. in Seoul"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-17T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-17T19:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "file": "days/2027-01-22.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5176-2027-01-22T2000",
+     "name": {
+      "ko": "2027 에픽하이 콘서트",
+      "en": "2027 에픽하이 콘서트"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-22T20:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-22T22:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "file": "days/2027-01-23.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5176-2027-01-23T1800",
+     "name": {
+      "ko": "2027 에픽하이 콘서트",
+      "en": "2027 에픽하이 콘서트"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-23T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-23T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "file": "days/2027-01-24.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5176-2027-01-24T1600",
+     "name": {
+      "ko": "2027 에픽하이 콘서트",
+      "en": "2027 에픽하이 콘서트"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-01-24T16:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-01-24T18:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "file": "days/2027-02-04.json",
+   "crowdLevel": "high",
+   "shows": [
+    {
+     "id": "evt5175-2027-02-04T2000",
+     "name": {
+      "ko": "캣츠아이 첫 단독 내한공연",
+      "en": "캣츠아이 첫 단독 내한공연"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-02-04T20:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-02-04T22:44",
+     "startSource": "manual",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "file": "days/2027-02-20.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5187-2027-02-20T1800",
+     "name": {
+      "ko": "2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''",
+      "en": "2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-02-20T18:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-02-20T20:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "file": "days/2027-02-21.json",
+   "crowdLevel": "low",
+   "shows": [
+    {
+     "id": "evt5187-2027-02-21T1700",
+     "name": {
+      "ko": "2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''",
+      "en": "2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''"
+     },
+     "venue": "KSPO_DOME",
+     "start": "2027-02-21T17:00",
+     "runtimeMin": 120,
+     "predictedEnd": "2027-02-21T19:44",
+     "startSource": "schedule",
+     "audienceEstimate": 9000,
+     "audienceSource": "venue_median"
+    }
+   ]
+  }
+ ]
 }

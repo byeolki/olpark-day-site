@@ -1,35 +1,35 @@
 {
   "method": "leave-one-month-out",
-  "showDays": 98,
+  "showDays": 95,
   "conditions": "operating",
   "weatherInputs": "climatology",
   "metrics": [
     {
       "target": "entries_per_10min",
       "unit": "vehicles",
-      "model": 9.4,
-      "baselineB1": 17.8,
-      "baselineB2": 12.1
+      "model": 4.81,
+      "baselineB1": 4.88,
+      "baselineB2": 7.18
     },
     {
       "target": "peak_occupancy",
       "unit": "vehicles",
-      "model": 182,
-      "baselineB1": 410,
-      "baselineB2": 236
+      "model": 106.65,
+      "baselineB1": 106.65,
+      "baselineB2": 158.1
     },
     {
       "target": "exit_rush_length",
       "unit": "min",
-      "model": 11,
+      "model": 90.22,
       "baselineB1": null,
-      "baselineB2": 18
+      "baselineB2": null
     }
   ],
   "dispersion": {
     "compliance60": {
       "rushReductionPct": 0.1,
-      "co2KgSavedPerShowDay": 3.9
+      "co2KgSavedPerShowDay": 3.91
     }
   }
 }
