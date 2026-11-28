@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T21:20",
+ "generatedAt": "2026-11-29T08:29",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -59,41 +59,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-11-28",
-   "file": "days/2026-11-28.json",
-   "crowdLevel": "medium",
-   "shows": [
-    {
-     "id": "evt5168-2026-11-28T1800",
-     "name": {
-      "ko": "2026 다이나믹 듀오 단독 콘서트 \"가끔씩 오래 보자\" - 서울",
-      "en": "2026 다이나믹 듀오 단독 콘서트 \"가끔씩 오래 보자\" - 서울"
-     },
-     "venue": "OLYMPIC_HALL",
-     "start": "2026-11-28T18:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-11-28T20:33",
-     "startSource": "schedule",
-     "audienceEstimate": 2842,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5159-2026-11-28T1800",
-     "name": {
-      "ko": "[서울] 2026 조용필 & 위대한탄생 콘서트",
-      "en": "[서울] 2026 조용필 & 위대한탄생 콘서트"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2026-11-28T18:00",
-     "runtimeMin": 130,
-     "predictedEnd": "2026-11-28T20:54",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
   {
    "date": "2026-11-29",
    "file": "days/2026-11-29.json",
