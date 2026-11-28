@@ -14,22 +14,31 @@
     {
       "target": "peak_occupancy",
       "unit": "vehicles",
-      "model": 106.65,
-      "baselineB1": 106.65,
-      "baselineB2": 158.1
+      "model": 109.49,
+      "baselineB1": 109.49,
+      "baselineB2": 174.87
     },
     {
       "target": "exit_rush_length",
       "unit": "min",
-      "model": 90.22,
+      "model": 81.57,
       "baselineB1": null,
       "baselineB2": null
     }
   ],
+  "exitCapacity": {
+    "thresholdPct": 90,
+    "minMinutes": 10,
+    "showDaysAtCapacity": 19,
+    "showDays": 95,
+    "nonShowDaysAtCapacity": 0,
+    "nonShowDays": 143,
+    "maxMinutesAtCapacity": 55
+  },
   "dispersion": {
     "compliance60": {
-      "rushReductionPct": 0.1,
-      "co2KgSavedPerShowDay": 3.91
+      "rushReductionPct": -2.0,
+      "co2KgSavedPerShowDay": 0.02
     }
   }
 }
