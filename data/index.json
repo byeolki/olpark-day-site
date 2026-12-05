@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:25",
+ "generatedAt": "2026-12-05T09:47",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -60,27 +60,6 @@
  ],
  "days": [
   {
-   "date": "2026-12-04",
-   "file": "days/2026-12-04.json",
-   "crowdLevel": "very_high",
-   "shows": [
-    {
-     "id": "evt5161-2026-12-04T1900",
-     "name": {
-      "ko": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-      "en": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2026-12-04T19:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-04T21:44",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
-  {
    "date": "2026-12-05",
    "file": "days/2026-12-05.json",
    "crowdLevel": "low",
@@ -118,7 +97,7 @@
   {
    "date": "2026-12-06",
    "file": "days/2026-12-06.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "high",
    "shows": [
     {
      "id": "evt5161-2026-12-06T1600",
@@ -153,7 +132,7 @@
   {
    "date": "2026-12-11",
    "file": "days/2026-12-11.json",
-   "crowdLevel": "high",
+   "crowdLevel": "very_high",
    "shows": [
     {
      "id": "evt5172-2026-12-11T1900",
@@ -272,7 +251,7 @@
   {
    "date": "2026-12-18",
    "file": "days/2026-12-18.json",
-   "crowdLevel": "high",
+   "crowdLevel": "very_high",
    "shows": [
     {
      "id": "evt5178-2026-12-18T1900",
