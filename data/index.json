@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:17",
+ "generatedAt": "2026-12-13T16:26",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -59,55 +59,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-12",
-   "file": "days/2026-12-12.json",
-   "crowdLevel": "high",
-   "shows": [
-    {
-     "id": "evt5172-2026-12-12T1700",
-     "name": {
-      "ko": "2026 박지현 팬콘서트 〈멤버쉽 시즌2:2026 박지현 어워즈〉",
-      "en": "2026 박지현 팬콘서트 〈멤버쉽 시즌2:2026 박지현 어워즈〉"
-     },
-     "venue": "OLYMPIC_HALL",
-     "start": "2026-12-12T17:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-12T19:33",
-     "startSource": "schedule",
-     "audienceEstimate": 2842,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5188-2026-12-12T1800",
-     "name": {
-      "ko": "최유리 콘서트 2026 : 머무름 ENCORE",
-      "en": "최유리 콘서트 2026 : 머무름 ENCORE"
-     },
-     "venue": "TICKETLINK_ARENA",
-     "start": "2026-12-12T18:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-12T20:33",
-     "startSource": "schedule",
-     "audienceEstimate": 3500,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5170-2026-12-12T1800",
-     "name": {
-      "ko": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
-      "en": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2026-12-12T18:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-12T20:44",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
   {
    "date": "2026-12-13",
    "file": "days/2026-12-13.json",
@@ -307,7 +258,7 @@
   {
    "date": "2026-12-24",
    "file": "days/2026-12-24.json",
-   "crowdLevel": "high",
+   "crowdLevel": "medium",
    "shows": [
     {
      "id": "evt5179-2026-12-24T1930",
@@ -391,7 +342,7 @@
   {
    "date": "2026-12-26",
    "file": "days/2026-12-26.json",
-   "crowdLevel": "high",
+   "crowdLevel": "very_high",
    "shows": [
     {
      "id": "evt5179-2026-12-26T1700",
@@ -440,7 +391,7 @@
   {
    "date": "2026-12-27",
    "file": "days/2026-12-27.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "high",
    "shows": [
     {
      "id": "evt5179-2026-12-27T1600",
