@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:55",
+ "generatedAt": "2026-12-19T06:44",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -59,55 +59,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-18",
-   "file": "days/2026-12-18.json",
-   "crowdLevel": "very_high",
-   "shows": [
-    {
-     "id": "evt5178-2026-12-18T1900",
-     "name": {
-      "ko": "2026 DAY6 Special Concert ‘The Present’",
-      "en": "2026 DAY6 Special Concert ‘The Present’"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2026-12-18T19:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-18T21:44",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5186-2026-12-18T1930",
-     "name": {
-      "ko": "2026 XIA Musical Concert with Orchestra Vol.9",
-      "en": "2026 XIA Musical Concert with Orchestra Vol.9"
-     },
-     "venue": "TICKETLINK_ARENA",
-     "start": "2026-12-18T19:30",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-18T22:03",
-     "startSource": "schedule",
-     "audienceEstimate": 3500,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5174-2026-12-18T2000",
-     "name": {
-      "ko": "자우림 단독 콘서트 [ MIDNIGHT EXPRESS 2026-2027 ] - 서울",
-      "en": "자우림 단독 콘서트 [ MIDNIGHT EXPRESS 2026-2027 ] - 서울"
-     },
-     "venue": "OLYMPIC_HALL",
-     "start": "2026-12-18T20:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-18T22:33",
-     "startSource": "schedule",
-     "audienceEstimate": 2842,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
   {
    "date": "2026-12-19",
    "file": "days/2026-12-19.json",
@@ -293,7 +244,7 @@
   {
    "date": "2026-12-26",
    "file": "days/2026-12-26.json",
-   "crowdLevel": "high",
+   "crowdLevel": "very_high",
    "shows": [
     {
      "id": "evt5179-2026-12-26T1700",
