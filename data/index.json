@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:43",
+ "generatedAt": "2026-12-25T07:37",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -59,41 +59,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-24",
-   "file": "days/2026-12-24.json",
-   "crowdLevel": "medium",
-   "shows": [
-    {
-     "id": "evt5179-2026-12-24T1930",
-     "name": {
-      "ko": "2026 THE BOYZ CONCERT : ZENERATION III",
-      "en": "2026 THE BOYZ CONCERT : ZENERATION III"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2026-12-24T19:30",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-24T22:14",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5173-2026-12-24T2000",
-     "name": {
-      "ko": "2026 박진영 콘서트 〈WET〉",
-      "en": "2026 박진영 콘서트 〈WET〉"
-     },
-     "venue": "OLYMPIC_HALL",
-     "start": "2026-12-24T20:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-24T22:33",
-     "startSource": "schedule",
-     "audienceEstimate": 2842,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
   {
    "date": "2026-12-25",
    "file": "days/2026-12-25.json",
