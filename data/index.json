@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T06:34",
+ "generatedAt": "2026-12-28T06:59",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -60,44 +60,9 @@
  ],
  "days": [
   {
-   "date": "2026-12-27",
-   "file": "days/2026-12-27.json",
-   "crowdLevel": "medium",
-   "shows": [
-    {
-     "id": "evt5179-2026-12-27T1600",
-     "name": {
-      "ko": "2026 THE BOYZ CONCERT : ZENERATION III",
-      "en": "2026 THE BOYZ CONCERT : ZENERATION III"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2026-12-27T16:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-27T18:44",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    },
-    {
-     "id": "evt5182-2026-12-27T1700",
-     "name": {
-      "ko": "2026 CRUSH CONCERT [CRUSH H♥UR]",
-      "en": "2026 CRUSH CONCERT [CRUSH H♥UR]"
-     },
-     "venue": "TICKETLINK_ARENA",
-     "start": "2026-12-27T17:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2026-12-27T19:33",
-     "startSource": "schedule",
-     "audienceEstimate": 3500,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
-  {
    "date": "2026-12-31",
    "file": "days/2026-12-31.json",
-   "crowdLevel": "high",
+   "crowdLevel": "medium",
    "shows": [
     {
      "id": "evt5177-2026-12-31T2100",
@@ -139,7 +104,7 @@
   {
    "date": "2027-01-02",
    "file": "days/2027-01-02.json",
-   "crowdLevel": "low",
+   "crowdLevel": "medium",
    "shows": [
     {
      "id": "evt5177-2027-01-02T1800",
