@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:59",
+ "generatedAt": "2026-12-29T10:38",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -62,7 +62,7 @@
   {
    "date": "2026-12-31",
    "file": "days/2026-12-31.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "high",
    "shows": [
     {
      "id": "evt5177-2026-12-31T2100",
@@ -104,7 +104,7 @@
   {
    "date": "2027-01-02",
    "file": "days/2027-01-02.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "low",
    "shows": [
     {
      "id": "evt5177-2027-01-02T1800",
