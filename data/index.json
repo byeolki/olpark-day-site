@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:19",
+ "generatedAt": "2027-01-02T08:25",
  "modelVersion": "2025v1",
  "crowdThresholds": {
   "medium": 1822,
@@ -59,27 +59,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2027-01-01",
-   "file": "days/2027-01-01.json",
-   "crowdLevel": "low",
-   "shows": [
-    {
-     "id": "evt5177-2027-01-01T1900",
-     "name": {
-      "ko": "2026 성시경 연말 콘서트 〈성시경〉",
-      "en": "2026 성시경 연말 콘서트 〈성시경〉"
-     },
-     "venue": "KSPO_DOME",
-     "start": "2027-01-01T19:00",
-     "runtimeMin": 120,
-     "predictedEnd": "2027-01-01T21:44",
-     "startSource": "schedule",
-     "audienceEstimate": 9000,
-     "audienceSource": "venue_median"
-    }
-   ]
-  },
   {
    "date": "2027-01-02",
    "file": "days/2027-01-02.json",
@@ -188,7 +167,7 @@
   {
    "date": "2027-01-16",
    "file": "days/2027-01-16.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "low",
    "shows": [
     {
      "id": "evt5181-2027-01-16T1700",
@@ -223,7 +202,7 @@
   {
    "date": "2027-01-17",
    "file": "days/2027-01-17.json",
-   "crowdLevel": "medium",
+   "crowdLevel": "high",
    "shows": [
     {
      "id": "evt5184-2027-01-17T1700",
